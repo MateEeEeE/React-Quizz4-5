@@ -1,0 +1,102 @@
+.users {
+  padding: 50px 16px;
+  background: #fff;
+}
+
+.users__container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.users__title {
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  color: #1d1d1f;
+  margin-bottom: 10px;
+}
+
+.users__subtitle {
+  color: #6e6e73;
+  font-size: 14px;
+  margin-bottom: 26px;
+}
+
+.users__state {
+  padding: 18px;
+  background: #f5f5f7;
+  border-radius: 12px;
+  color: #1d1d1f;
+}
+
+.users__error {
+  padding: 18px;
+  background: #fff1f1;
+  border: 1px solid #ffd2d2;
+  border-radius: 12px;
+  color: #8a1f1f;
+}
+
+.users__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.userCard {
+  background: #f5f5f7;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.userCard__top {
+  margin-bottom: 14px;
+}
+
+.userCard__name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1d1d1f;
+  margin-bottom: 4px;
+}
+
+.userCard__username {
+  font-size: 13px;
+  color: #6e6e73;
+}
+
+.userCard__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #e6e6ea;
+}
+
+.userCard__label {
+  font-size: 12px;
+  color: #6e6e73;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.userCard__value {
+  font-size: 14px;
+  color: #1d1d1f;
+  text-decoration: none;
+}
+
+.userCard__value:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .users__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .users__grid {
+    grid-template-columns: 1fr;
+  }
+}
